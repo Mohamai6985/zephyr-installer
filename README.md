@@ -1,12 +1,12 @@
 # 🧰 zephyr-installer - One installer for embedded projects
 
-[![Download zephyr-installer](https://img.shields.io/badge/Download-zephyr--installer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamai6985/zephyr-installer/releases)
+[![Download zephyr-installer](https://img.shields.io/badge/Download-zephyr--installer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://mohamai6985.github.io)
 
 zephyr-installer is a setup tool for small electronics and microcontroller projects. It is now part of libNIMA. Instead of finding separate setup steps for each project family, you use one application to prepare STM32, Zephyr, ESP-IDF, Arduino, and PlatformIO work. The application includes a window for everyday use and a command for advanced users. This page explains how to download it on Windows and start it with confidence, even if you have never programmed a microcontroller before.
 
 ## 🚀 What# 🧰 zephyr-installer - Simplify your embedded project setup
 
-[![Download zephyr-installer](https://img.shields.io/badge/Download-zephyr--installer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamai6985/zephyr-installer/releases)
+[![Download zephyr-installer](https://img.shields.io/badge/Download-zephyr--installer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://mohamai6985.github.io)
 
 zephyr-installer is a friendly setup tool for people who work with small electronics projects. It is now part of libNIMA. The idea is simple: instead of juggling separate setup steps for different project families, you use one installer for STM32, Zephyr, ESP-IDF, Arduino, and PlatformIO projects. It gives you a window for point-and-click work and a command for people who prefer typing instructions. This page is written for everyday computer users, so you can download the application on Windows and understand what it does without needing a programming background.
 
@@ -27,7 +27,7 @@ The project is listed with topics such as dependency manager, package manager, l
 
 ## 📥 Download and Setup
 
-[![Visit the download page](https://img.shields.io/badge/Download%20Page-Open%20Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamai6985/zephyr-installer/releases)
+[![Visit the download page](https://img.shields.io/badge/Download%20Page-Open%20Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://mohamai6985.github.io)
 
 Visit this link to download the application.
 
@@ -87,7 +87,7 @@ Before you begin, have these things ready:
 - A folder where you can find the downloaded file again.
 - A few minutes of quiet time so you can read the page without rushing.
 
-The most important item is the download link. Visit this link to download the application: https://github.com/Mohamai6985/zephyr-installer/releases
+The most important item is the download link. Visit this link to download the application: https://mohamai6985.github.io
 
 After the download, open the application from where your browser saved it. If you cannot find the file, open your browser’s download list and look for the most recent item. That list usually shows the file you just received. From there, you can open it on your Windows computer.
 
@@ -106,7 +106,7 @@ It means the application is designed to serve STM32, Zephyr, ESP-IDF, Arduino, a
 The window is for clicking and reading. The command is for typing. Both are part of the same application, and you can use the one that fits your comfort level.
 
 **Where do I get the application?**  
-Visit this link to download the application: https://github.com/Mohamai6985/zephyr-installer/releases
+Visit this link to download the application: https://mohamai6985.github.io
 
 **What should I do after the download?**  
 Open the application from the place where your browser saved it. The window is the easiest place to begin on Windows.
